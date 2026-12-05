@@ -13,4 +13,4 @@ python shelfy.py shelves
 python shelfy.py open 1
 
 ## Made by
-<Aishwarya gaur>, 1st year B.Tech
+Aishwarya gaur, 1st year B.Tech
